@@ -1,6 +1,4 @@
-# Guia de desenvolvimento aplicações Web utilizando React.js
-
-### Preparando ambiente
+# Preparando ambiente
 
 É esperado que o repositório do projeto seja inicializado previamente com o necessário para iniciar codificação de aplicações React. Caso seja explicitamente solicitado a criação de um projeto deverá conter os seguintes itens básicos:
 
@@ -10,7 +8,7 @@
 
 Nos casos onde for necessário levantar servidores de backend também estará disponível uma receita de ambiente de desenvolvimento utilizando Docker. Este ambiente será  utilizado para desenvolvimento e homologação. Um exemplo de ambiente de desenvolvimento está disponível em: [https://github.com/agencianacionaldocinema/](https://github.com/agencianacionaldocinema/sim-dev-frontend)[sim-dev-frontend](https://github.com/agencianacionaldocinema/sim-dev-frontend)
 
-### Versões das ferramentas
+# Versões das ferramentas
 
 A aplicação deve utilizar a versão mais atual do React, além disso é esperado que o ambiente de desenvolvimento possua as seguintes ferramentas:
 
@@ -22,7 +20,7 @@ A aplicação deve utilizar a versão mais atual do React, além disso é espera
 
 Caso exista alguma necessidade específica ou problema de compatibilidade com as sugeridas, solicitações de mudança devem ser submetidas como atualizações no ambiente de desenvolvimento.
 
-### Estilo de código e formatação
+# Estilo de código e formatação
 
 A aplicação criada utilizando o script *create-react-app- já será configurada para checagem automática de problemas mais comuns de codificação utilizando regras do ESLint. É esperado que o  código entregue seja aderente a essas regras.
 
@@ -34,14 +32,14 @@ Como referência a boas práticas de codificação utilizaremos os seguinte guia
 - [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) 
 
-### Identidade visual,  estilo dos componentes, usabilidade e acessibilidade
+# Identidade visual,  estilo dos componentes, usabilidade e acessibilidade
 
 O [Guia de identidade visual, estilo dos co](https://www.ancine.gov.br/)[mpone](https://www.ancine.gov.br/)[ntes, usabilidade e acessibilidade](https://www.ancine.gov.br/) é base para construção de qualquer interface gráfica. Neste guia estão descritas principais soluções de interface adotadas no projetos: Organização de menus, breadcrumbs, grid com barra de buscas, etc.
 
 Além disso é recomendada a utilização de [styled-components](https://www.styled-components.com/) para descrever customizações de estilo no nível do componente.
 
 
-### Gerenciamento dos estados da aplicação
+# Gerenciamento dos estados da aplicação
 
 Para aplicações simples, com conjunto reduzido de estados e componentes, é suficiente armazenar o estado internamente em cada componente como descrito no [manual](https://reactjs.org/docs/lifting-state-up.html) do React.js.
 
@@ -64,13 +62,13 @@ Orientações gerais sobre organização do estado e boas práticas estão dispo
 - [FAQ Redux - Organizando estado](https://redux.js.org/docs/faq/OrganizingState.html)
 - Artigo [You Might Not Need Redux](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
 
-### Utilização de rotas
+# Utilização de rotas
 
 Um padrão comum nas aplicações Web é utilização de rotas para segmentar os contextos da aplicação. Recomendamos utilizar rotas declarativas para registrar as informações de navegação. As rotas devem ser previamente especificadas no documento de requisitos.
 
 Os componentes da biblioteca [react-router](https://github.com/ReactTraining/react-router) devem ser utilizados para definir as rotas de maneira declarativa.
 
-### Autenticação e autorização
+# Autenticação e autorização
 
 Qualquer restrição de acesso deve estar descrita no documento de requisitos. A autenticação e autorização de usuários é controlada através do servidor no endereço [https://sso.ancine.gov.br](https://sso.ancine.gov.br). Na maioria das vezes o código do ambiente de desenvolvimento já disponibilizará a integração necessária. 
 
@@ -83,7 +81,7 @@ O processo de configuração envolve os seguintes passos:
 
 - Configurar adaptador javascript aplicação  do código do projeto código de integração utilizando biblioteca [keycloak.js](http://www.keycloak.org/docs/latest/securing_apps/index.html#_javascript_adapter).
 
-### Testes
+# Testes
 
 Os requisitos de teste devem ser definidos em conjunto com a especificação de cada funcionalidade que será desenvolvida. É esperado que o código entregue passe em todos os testes, já entregues e novos.
 
@@ -93,7 +91,7 @@ Para testes funcionais *End to End- devem utilizar preferencialmente a ferrament
 
 
 
-### Repositório de código
+# Repositório de código
 
 Utilizaremos GIT como ferramenta de controle de versões. Dependendo da necessidade, o repositório de código estará localizado no servidor interno [https://gitlab.ancine.gov.br](https://gitlab.ancine.gov.br) ou no servidor público [https://github.com/agencianacionaldocinema](https://github.com/agencianacionaldocinema).
 
@@ -101,7 +99,7 @@ Como padrão, o repositório terá inicialmente duas branches: *master- e *devel
 
 Como de estilo do texto dos *commits- utilizaremos o [Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/).
 
-### Componentes recomendados
+# Componentes recomendados
 
 Os seguintes componentes são recomendados.
 
