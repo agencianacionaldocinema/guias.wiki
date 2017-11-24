@@ -1,3 +1,15 @@
+[Preparando ambiente](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#preparando-ambiente)
+[Versões das ferramentas](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#vers%C3%B5es-das-ferramentas)
+[Estilo de código e formatação](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#estilo-de-c%C3%B3digo-e-formata%C3%A7%C3%A3o)
+[Identidade visual,  estilo dos componentes, usabilidade e acessibilidade](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#identidade-visual--estilo-dos-componentes-usabilidade-e-acessibilidade)
+[[Gerenciamento dos estados da aplicação](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#gerenciamento-dos-estados-da-aplica%C3%A7%C3%A3o)
+[Utilização de rotas](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#utiliza%C3%A7%C3%A3o-de-rotas)
+[Autenticação e autorização](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#autentica%C3%A7%C3%A3o-e-autoriza%C3%A7%C3%A3o)
+[Testes](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#testes)
+[Repositório de código](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#reposit%C3%B3rio-de-c%C3%B3digo)
+[Componentes recomendados](https://github.com/agencianacionaldocinema/guias/wiki/Guia-de-desenvolvimento-aplica%C3%A7%C3%B5es-Web-utilizando-React.js#componentes-recomendados)
+
+
 # Preparando ambiente
 
 É esperado que o repositório do projeto seja inicializado previamente com o necessário para iniciar codificação de aplicações React. Caso seja explicitamente solicitado a criação de um projeto deverá conter os seguintes itens básicos:
@@ -101,7 +113,7 @@ Como de estilo do texto dos *commits- utilizaremos o [Udacity Git Commit Message
 
 # Componentes recomendados
 
-Os seguintes componentes são recomendados.
+Os seguintes componentes são recomendados:
 
 - Apollo-client, cliente para serviço GraphQL.
 - Redux, para gerenciamento de estados.
@@ -115,4 +127,4 @@ Como referência de componentes React utilizamos:
 - [https://js.coach/](https://js.coach/)
 - [https://github.com/enaqx/awesome-react](https://github.com/enaqx/awesome-react)
 
-É preferível ter a menor a quantidade de dependências externas possível. Qualquer necessidade de incluir uma biblioteca externa deve ser submetidas para avaliação à equipe de arquitetura e ao líder técnico do projeto ou grupo de trabalho do mesmo.
+É preferível ter a menor a quantidade de dependências externas possível. Qualquer necessidade de incluir uma biblioteca externa deve ser submetida a avaliação da equipe de arquitetura e ao líder técnico do projeto.
